@@ -19,8 +19,11 @@ At present the project uses a pretty standard 433 MHz transmitter, with an optio
 this module is readily available from local electronics suppliers and online international ones, in a range of qualities and prices. I recommend you pick up a 433 MHz receiver as well if you can, it's really useful for debugging. they're usually sold in pairs and if you're getting them from a less reputable seller, consider buying two sets 
 
 they sell for anywhere from $2-3 USD a pair to $10-15 USD a pair from brand retailers. 
+Transmitter:
+![2008-8 433 MHz transmitter, a 3 pin circuit with raised silver disk and copper coloured coil on the board](https://github.com/smouldery/shock-collar-control/blob/master/2008-8%20433%20MHz%20transmitter.jpg?raw=true)
+Receiver:
+![a 4 pin circuit board with a small black IC, a green column with a screw on top and copper coils around the side, and a small copper coil of thick wire.](https://github.com/smouldery/shock-collar-control/blob/master/2008-8%20433%20MHz%20receiver.jpg?raw=true)
 
-<image will be inserted here>
 
 ## other compatible transmitters 
 
