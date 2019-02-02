@@ -43,6 +43,12 @@ NOTE: this has been tested on Raspbian GNU/Linux 9 (stretch), and the automated 
 
 if it doesn't work, try another reboot.
 
+# TESTING
+
+make sure your collar is on etc. follow the 'encoding' instructions for your collar but transmit using the BOT not the remote to encode it to the bot. i'm working on a way to have both the remote and the bot work at once but with the current code that won't be possible. 
+
+if you have a receiver connected, you can also use something like piscope to check it's transmitting correctly. 
+
 
 
 
