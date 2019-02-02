@@ -2,6 +2,16 @@ NOTE: this has been tested on Raspbian GNU/Linux 9 (stretch), and the automated 
 
 # HARDWARE SETUP
 
+refer to the below images for a pinout
+first, the pi: 
+pin 2 and 4 are 5v, one to each module.
+pin 9 and 14 are GND. you can use any GND but each module needs one. 
+pin 11 is the TRANSMITTER data line and pin 13 is the RECEIVER data line.
+
+![a Raspberry Pi 2 model B board being held, it is in a black case and a thumb is visible holding back wires. there are six wires of various colours, and a red light above them. on pin 2 and 4 red wires are attached with the label "these are both 5v lines - one goes to each module". on pin 9, a green wire is attached, and on pin 14, a blue wire is attached, which both have the label "these are both GND pins. one to each module". on pin 11, a brown/orange wire is attached - this is labelled "this goes to the TRANSMITTER data pin". on pin 13, a yellow wire is attached - this is labelled "this goes to the RECEIVER pin"](https://raw.githubusercontent.com/smouldery/shock-collar-control/master/raspberry-pi-pinout_annotated.jpg)
+
+receiver/transmitter pinout is a WIP and will be added soon.
+
 # SOFTWARE INSTALL
 ## AUTOMATED INSTALL
 
