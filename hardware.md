@@ -2,7 +2,7 @@
 for convenience, I've linked some common residential area regulations below. this is not legal advice, and is not endorsed by any of the below authorities, it's just a link where you can read some more. 
 * [FCC (north america)](https://www.ecfr.gov/cgi-bin/text-idx?SID=07afa10108f9d8a043315e3b8bccc00f&mc=true&node=pt47.1.15&rgn=div5#se47.1.15_1240)
 * [Australia](https://www.acma.gov.au/theACMA/spectrum-at-434-mhz-for-low-powered-devices)
-*[other regions (wikipedia page link)](https://en.wikipedia.org/wiki/LPD433#Usage_by_country)
+* [other regions (wikipedia page link)](https://en.wikipedia.org/wiki/LPD433#Usage_by_country)
 it is SOLELY YOUR RESPONSIBILITY to ensure the devices and systems you use are compliant with local laws. 
 
 # Collar and remote
