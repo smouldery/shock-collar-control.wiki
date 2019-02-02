@@ -1,3 +1,5 @@
+
+***
 NOTE: this has been tested on Raspbian GNU/Linux 9 (stretch), and the automated script SHOULD work from a clean install once you have a working internet connection (this is required). results on other versions or on an existing raspbian 9 install.
 
 # HARDWARE SETUP
@@ -37,9 +39,9 @@ NOTE: this has been tested on Raspbian GNU/Linux 9 (stretch), and the automated 
 5. download the python script from github with sudo wget -O \`pwd\`/collarbot/collarbot.py 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot.py'
 6. add your bot token to the config file (this also creates the config file) sudo echo "TOKEN = '<yourtoken>' >> \`pwd\`/collarbot/collarbot_config.py (replace <yourtoken> with your discord bot token before running this!)
 7. make the rc.local file executable with `sudo chmod +x /etc/rc.local`
+NOTE: step 8 only needs to be done ONCE per install. if this process is being followed twice on the same machine, make sure only ONE line is present in rc.local
 8. add a line to rc.local to start the bot on boot with sudo sed -i -e '$i \python3 '\`pwd\`'/collarbot/collarbot.py &\n' /etc/rc.local
-9. (OPTIONAL) add a file to warn users of the auto-install script if it's already installed, as the script does NOT check for duplicate rc.local entries and more than one bot running is bad news. `sudo echo "installed" >> /root/collarbot`
-10. reboot your pi! `sudo reboot`
+9. reboot your pi! `sudo reboot`
 
 if it doesn't work, try another reboot.
 
