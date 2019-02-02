@@ -10,7 +10,12 @@ pin 11 is the TRANSMITTER data line and pin 13 is the RECEIVER data line.
 
 ![a Raspberry Pi 2 model B board being held, it is in a black case and a thumb is visible holding back wires. there are six wires of various colours, and a red light above them. on pin 2 and 4 red wires are attached with the label "these are both 5v lines - one goes to each module". on pin 9, a green wire is attached, and on pin 14, a blue wire is attached, which both have the label "these are both GND pins. one to each module". on pin 11, a brown/orange wire is attached - this is labelled "this goes to the TRANSMITTER data pin". on pin 13, a yellow wire is attached - this is labelled "this goes to the RECEIVER pin"](https://raw.githubusercontent.com/smouldery/shock-collar-control/master/raspberry-pi-pinout_annotated.jpg)
 
-receiver/transmitter pinout is a WIP and will be added soon.
+RECEIVER pinout:
+![a '2008-8' model 433 MHz Receiver with annotated labels. there are 4 pins, but the second pin from the left is not attached to a wire. the leftmost pin is labelled GND on the receiver , has a blue wire attached and is labelled "GND pin - from pin 9 or 14". the pin second from the right has a yellow wire attached, and is labelled "from pin 11 - Data Out". the pin on the far right has a red wire attached, and is labelled "5v line (from pin 2 or 4)](https://raw.githubusercontent.com/smouldery/shock-collar-control/master/receiver_pinout_annotated.jpg)
+
+TRANSMITTER pinout:
+
+![a '2008-8' model 433 MHz transmitter with annotated labels. there are three pins on the transmitter. the leftmost pin has an orange wire attached, and is labelled "Data line IN - from pin 11". the middle pin has a red wire attached, and is labelled "5v pin - to pin 2 or 4". the pin on the far right has a green wire attached, and is labelled "GND pin - to pin 9 or 14 (or any GND pin)](https://raw.githubusercontent.com/smouldery/shock-collar-control/master/transmitter_pinout_annotated.jpg)
 
 # SOFTWARE INSTALL
 ## AUTOMATED INSTALL
