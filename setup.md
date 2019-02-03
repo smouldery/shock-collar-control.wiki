@@ -29,7 +29,8 @@ NOTE: this has been tested on Raspbian GNU/Linux 9 (stretch), and the automated 
 2. navigate to the folder you'd like to install it. this is usually your home drive (you can use `cd ~/` to do this)
 3. download https://raw.githubusercontent.com/smouldery/shock-collar-control/master/setup.sh to your pi - you can use the following command: `wget https://raw.githubusercontent.com/smouldery/shock-collar-control/master/setup.sh`
 4. make sure your discord bot is set up and you have the token, for help on this see [this guide](https://discordpy.readthedocs.io/en/rewrite/discord.html)
-5. run the script and provide your TOKEN when prompted, using `sudo ./setup.sh` (the script has to run as root due to the files we're modifying, and since we're installing packages.). this script will reboot your pi and it SHOULD start your bot automatically (make sure it's been invited to a channel). if it doesn't work first time, try rebooting your pi with `sudo reboot`
+5. make the script executable with `sudo chmod +x setup.sh`
+6. run the script and provide your TOKEN when prompted, using `sudo ./setup.sh` (the script has to run as root due to the files we're modifying, and since we're installing packages.). this script will reboot your pi and it SHOULD start your bot automatically (make sure it's been invited to a channel). if it doesn't work first time, try rebooting your pi with `sudo reboot`
 
 ## manual install - most of these need to be run as root, the code will assume you're using 'sudo' not logged in as root.
 1. update package list with `sudo apt-get update`
@@ -38,12 +39,12 @@ NOTE: this has been tested on Raspbian GNU/Linux 9 (stretch), and the automated 
 4. make the main bot directory with `sudo mkdir /opt/collarbot/`
 5. download the python script from github with `sudo wget -O /opt/collarbot/collarbot.py 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot.py'`
 6. add your bot token to the config file (this also creates the config file) `sudo echo "TOKEN = '<yourtoken>' >> /opt/collarbot/collarbot_config.py` (replace <yourtoken> with your discord bot token before running this!)
-7. make the rc.local file executable with `sudo chmod +x /etc/rc.local`
-NOTE: step 8 only needs to be done ONCE per install. if this process is being followed twice on the same machine, make sure only ONE line is present in rc.local
-8. add a line to rc.local to start the bot on boot with `sudo sed -i -e '$i \python3 /opt/collarbot/collarbot.py &\n' /etc/rc.local`
-9. reboot your pi! `sudo reboot`
+7. download the systemd service using `sudo wget -O /etc/systemd/system/collarbot.service 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot.service'
+8. reload systemd using `sudo systemctl daemon-reload
+9. enable start on boot using `sudo systemctl enable collarbot
+10. start your bot! use `sudo systemctl start collarbot`
 
-if it doesn't work, try another reboot.
+in 5-10 seconds your bot should be working - no reboot required! 
 
 # TESTING
 
