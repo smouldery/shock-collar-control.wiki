@@ -49,7 +49,9 @@ if it doesn't work, try another reboot.
 
 make sure your collar is on etc. follow the 'encoding' instructions for your collar but transmit using the BOT not the remote to encode it to the bot. i'm working on a way to have both the remote and the bot work at once but with the current code that won't be possible. 
 
-if you have a receiver connected, you can also use something like piscope to check it's transmitting correctly. 
+you can check the transmitter is working in theory by using something like [piscope](http://abyz.me.uk/rpi/pigpio/piscope.html) to check pin 17 is transmitting. 
+
+if you have a receiver connected, you can also use piscope to check it's transmitting correctly (check pin 27)
 
 
 
