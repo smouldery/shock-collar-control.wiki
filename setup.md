@@ -40,9 +40,10 @@ NOTE: this has been tested on Raspbian GNU/Linux 9 (stretch), and the automated 
 5. download the python script from github with `sudo wget -O /opt/collarbot/collarbot.py 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot.py'`
 6. add your bot token to the config file (this also creates the config file) `sudo echo "TOKEN = '<yourtoken>' >> /opt/collarbot/collarbot_config.py` (replace <yourtoken> with your discord bot token before running this!)
 7. download the systemd service using `sudo wget -O /etc/systemd/system/collarbot.service 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot.service'
-8. reload systemd using `sudo systemctl daemon-reload
-9. enable start on boot using `sudo systemctl enable collarbot
-10. start your bot! use `sudo systemctl start collarbot`
+8. add user 'nobody' to gpio user group `sudo usermod -a -G gpio nobody`
+9. reload systemd using `sudo systemctl daemon-reload
+10. enable start on boot using `sudo systemctl enable collarbot
+11. start your bot! use `sudo systemctl start collarbot`
 
 in 5-10 seconds your bot should be working - no reboot required! 
 
