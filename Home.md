@@ -1,3 +1,5 @@
+# RELEASE CANDIDATE 0.6 in bugfix/testing stage!!
+
 Welcome to the shock-collar-control wiki!
 
 This project aims to control a readily available shock collar remotely.
