@@ -99,6 +99,9 @@ unclear if there's a 'minimum time' but times less than 0.25s reliably don't wor
 * remote ID used: 00101100101001010
 * transmitted for as long as you send the signal (max 10s)
 
+here's a visual representation (recorded RF output of the remote):
+![a screenshot of audacity showing pulses described in this wiki page](https://i.imgur.com/KuQPv8G.png)
+
 2:
 * `S11110001001011001010010100011001011100000` 
 * S1 111 0001 00101100101001010 0011001 0111 000 00 
