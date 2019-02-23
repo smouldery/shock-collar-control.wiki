@@ -18,14 +18,14 @@ these three elements are assembled into a string of 42 bits
 
 # Sequence
 
-<opening bits (S1)>
+<opening bits (2 bits)>
 <mode(4 bits)>
 <channel(3 bits)>
-<ID SEQUENCE (11 bits)>
+<remote ID (11 bits)>
 <power level (7 bit binary encoding of number)>
 <Inverse  mode (4 bits)>
 <inverse channel (3 bits)>
-<closing bits(00)>
+<closing bits(2 bits)>
 
 ### opening bits
 Length: 2 bits
@@ -62,13 +62,6 @@ sequence:
 decimal integer between 0 and 100 encoded in a 7 bit binary number 
 binary space would allow for 127 to be encoded but unclear what will occur when numbers above 100 given.
 
-### inverse channel
-length: 3 bits
-changes: YES
-sequence:
-for channel 1, `111`
-for channel 2, `000`
-
 ### inverse mode
 length: 4 bits
 changes: YES
@@ -78,6 +71,39 @@ for 'beep' mode, `1101`
 for 'vibrate' mode, `1011`
 for 'shock' mode, `0111`
 
+### inverse channel
+length: 3 bits
+changes: YES
+sequence:
+for channel 1, `111`
+for channel 2, `000`
 
+### closing bits
+length: 2 bits
+changes: NO
+sequence: `00`
 
+# Time
+Simple time-regulation - it does the thing for as long as it receives the signal. auto-safety cutout after 10s.
+unclear if there's a 'minimum time' but times less than 0.25s reliably don't work. above that USUALLY works, 0.50 almost always works.
 
+# examples:
+1:
+S10000100001011001010010100000001110111100 
+S1 000 0100 00101100101001010 0000001 1101 111 00 
+
+mode: 2 (beep)
+channel: 1
+power: 1
+remote ID used: 00101100101001010
+transmitted for as long as you send the signal (max 10s)
+
+2:
+
+S1 111 0001 00101100101001010 0011001 0111 000 00 
+
+mode: 4 (shock)
+channel: 2
+power: 25 (0011001)
+remote ID used: 00101100101001010
+transmitted for as long as you send the signal (max 10s)
