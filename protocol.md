@@ -1,4 +1,5 @@
 # BASIC STRUCTURE
+_ONE WAY transmission - collar is RECEIVER only. _
 Consists of a string of 42 binary bits, with the first bit being a special length (unclear if this is required)
 **zero:**
 * transmit for  150000 nanoseconds / 0.15 milliseconds
