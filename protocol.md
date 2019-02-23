@@ -89,21 +89,21 @@ unclear if there's a 'minimum time' but times less than 0.25s reliably don't wor
 
 # examples:
 1:
-`S10000100001011001010010100000001110111100`
-S1 000 0100 00101100101001010 0000001 1101 111 00 
+* `S10000100001011001010010100000001110111100`
+* S1 000 0100 00101100101001010 0000001 1101 111 00 
 
-mode: 2 (beep)
-channel: 1
-power: 1
-remote ID used: 00101100101001010
-transmitted for as long as you send the signal (max 10s)
+* mode: 2 (beep)
+* channel: 1
+* power: 1
+* remote ID used: 00101100101001010
+* transmitted for as long as you send the signal (max 10s)
 
 2:
-`S11110001001011001010010100011001011100000` 
-S1 111 0001 00101100101001010 0011001 0111 000 00 
+* `S11110001001011001010010100011001011100000` 
+* S1 111 0001 00101100101001010 0011001 0111 000 00 
 
-mode: 4 (shock)
-channel: 2
-power: 25 (0011001)
-remote ID used: 00101100101001010
-transmitted for as long as you send the signal (max 10s)
+* mode: 4 (shock)
+* channel: 2
+* power: 25 (0011001)
+* remote ID used: 00101100101001010
+* transmitted for as long as you send the signal (max 10s)
