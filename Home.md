@@ -1,4 +1,4 @@
-# RELEASE CANDIDATE 0.6 in bugfix/testing stage!!
+# release 0.6 now live!
 
 Welcome to the shock-collar-control wiki!
 
