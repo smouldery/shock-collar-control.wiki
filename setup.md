@@ -34,16 +34,19 @@ NOTE: this has been tested on Raspbian GNU/Linux 9 (stretch), and the automated 
 
 ## manual install - most of these need to be run as root, the code will assume you're using 'sudo' not logged in as root.
 1. update package list with `sudo apt-get update`
-2. install python and pip `sudo apt-get install python3 python3-pip`
-3. install python modules with `sudo pip3 install gpiozero` and `sudo pip3 install discord`
+2. install python and pip, and pigpio + python3 pigpio `sudo apt-get install python3 python3-pip pigpio python3-pigpio`
+3. install python module with `sudo pip3 install discord`
 4. make the main bot directory with `sudo mkdir /opt/collarbot/`
-5. download the python script from github with `sudo wget -O /opt/collarbot/collarbot.py 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot.py'`
-6. add your bot token to the config file (this also creates the config file) `sudo echo "TOKEN = '<yourtoken>' >> /opt/collarbot/collarbot_config.py` (replace <yourtoken> with your discord bot token before running this!)
-7. download the systemd service using `sudo wget -O /etc/systemd/system/collarbot.service 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot.service'
+5. download the python script and config file from github with `sudo wget -O /opt/collarbot/collarbot.py 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot.py'` and `sudo wget -O /opt/collarbot/collarbot_config.py 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot_config.py'`
+6. add your bot token to the config file  `sudo echo "TOKEN = '<yourtoken>' >> /opt/collarbot/collarbot_config.py` (replace <yourtoken> with your discord bot token before running this!)
+6.5 set permissions on these files `sudo chown -R nobody /opt/collarbot/` and `sudo chmod -R 755 /opt/collarbot/`
+7. download the systemd service using `sudo wget -O /etc/systemd/system/collarbot.service 'https://raw.githubusercontent.com/smouldery/shock-collar-control/master/collarbot.service'`
 8. add user 'nobody' to gpio user group `sudo usermod -a -G gpio nobody`
+8.5 set permissions on systemd service `chmod 755 /etc/systemd/system/collarbot.service`
 9. reload systemd using `sudo systemctl daemon-reload
-10. enable start on boot using `sudo systemctl enable collarbot
-11. start your bot! use `sudo systemctl start collarbot`
+10. enable the pigpio daemon to start on boot and start it `sudo systemctl enable --now pigpiod`
+11. enable start on boot for your bot using `sudo systemctl enable --now collarbot` (also starts it)
+
 
 in 5-10 seconds your bot should be working - no reboot required! 
 
