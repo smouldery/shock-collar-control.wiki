@@ -9,3 +9,6 @@ at present you'll find information on the project in one of the following pages:
 * [hardware](hardware) - outlining the compatible hardware and potential sources, as well as alternatives
 * [Decoding](decoding_the_protocol) - my process to find out how the collar and remote communicated.
 * [Protocol](protocol) - details of the communication protocol between collar and remote. 
+
+# RELATED PROJECTS
+[stpihkal page - specifics on this and other collars / toys](https://stpihkal.docs.buttplug.io/hardware/petrainer.html#introduction)
