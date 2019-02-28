@@ -2,16 +2,18 @@
 _ONE WAY transmission - collar is RECEIVER only. _
 Consists of a string of 42 binary bits, with the first bit being a special length (unclear if this is required)
 **zero:**
-* transmit for  150000 nanoseconds / 0.15 milliseconds
-* wait for 650000 nanoseconds / 0.65 milliseconds
+* transmit for  220 uS
+* wait for 820 uS
 
 **one:**
-* transmit for 730000 nanoseconds / 0.73 milliseconds 
-* Wait for 70000 nanoseconds / 0.07 milliseconds
+* transmit for 740 uS
+* wait for 300 uS
+
+(both zero and one have a sum of 1040 uS)
 
 **'S' (special starting 'one' bit)**
-* transmit for 1300000 nanoseconds / 1.30 milliseconds
-* wait for 70000 nanoseconds / 0.07 milliseconds
+* transmit for 1540 uS
+* wait for 800 uS
 
 these three elements are assembled into a string of 42 bits
 
