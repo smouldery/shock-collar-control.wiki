@@ -7,7 +7,8 @@ it is SOLELY YOUR RESPONSIBILITY to ensure the devices and systems you use are c
 
 # Collar and remote
 ## current hardware
-** work in progress **
+only works on SPECIFIC hardware. the most common one is this one [https://www.amazon.com/gp/product/B00W6UVROK/](https://www.amazon.com/gp/product/B00W6UVROK/) but it's found in many brands. if it looks like this (shape of remote and receiver) you're probably good, but I can't guarantee anything. 
+
 # Local Transmitter Controller
 ## current hardware
 ![a Raspberry Pi 2 model B board being held, it is in a black case and a thumb is visible holding back wires. there are six wires of various colours, and a red light above them. on pin 2 and 4 red wires are attached with the label "these are both 5v lines - one goes to each module". on pin 9, a green wire is attached, and on pin 14, a blue wire is attached, which both have the label "these are both GND pins. one to each module". on pin 11, a brown/orange wire is attached - this is labelled "this goes to the TRANSMITTER data pin". on pin 13, a yellow wire is attached - this is labelled "this goes to the RECEIVER pin"](https://raw.githubusercontent.com/smouldery/shock-collar-control/master/raspberry-pi-pinout_annotated.jpg)
