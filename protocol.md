@@ -24,7 +24,7 @@ these three elements are assembled into a string of 42 bits
 <opening bits (2 bits)>
 <mode(4 bits)>
 <channel(3 bits)>
-<remote ID (11 bits)>
+<remote ID (17 bits)>
 <power level (7 bit binary encoding of number)>
 <Inverse  mode (4 bits)>
 <inverse channel (3 bits)>
