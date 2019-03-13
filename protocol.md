@@ -52,10 +52,10 @@ for channel 1, `000`
 for channel 2, `111`
 
 ### remote ID
-length: 11 bits
+length: 17 bits
 changes: NO (unique to remote)
 sequence:
-11 bits, seems to be random based on remote?
+17 bits, seems to be random based on remote?
 for example `00101100101001010`
 
 ### power level
