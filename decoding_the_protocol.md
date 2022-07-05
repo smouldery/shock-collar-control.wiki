@@ -9,3 +9,5 @@ Initially I tried to convert them automatically using logic analyser software - 
 you can see my document [here](https://github.com/smouldery/shock-collar-control/blob/master/docs/collar%20decoding.ods?raw=true)
 
 once they were all decoded into binary, it became pretty clear what the protocol did as I captured more examples. 
+
+***NOTE - the section in the middle is your "Secret Key" - you need to find this out if you want to use your remote AND your PC at the same time. if you don't care and just want to use your PC, just choose a random key. 
